@@ -1,0 +1,51 @@
+[
+  {
+    "id": 1,
+    "name": "Viscose Georgette Saree",
+    "code": "TTDS1618",
+    "price": "1900",
+    "image": "image copy.png"
+  },
+  {
+    "id": 2,
+    "name": "Viscose Georgette Saree",
+    "code": "TTDS1618",
+    "price": "1850",
+    "image": "image copy 2.png"
+  },
+  {
+    "id": 3,
+    "name": "Viscose Georgette Saree",
+    "code": "TTDS1617",
+    "price": "1900",
+    "image": "DSC06886_5ea4eda1-bcba-4130-8a33-553bf1c877a1.avif"
+  },
+  {
+    "id": 4,
+    "name": "Elegant Pure Silk Saree",
+    "code": "TTDS933",
+    "price": "16400",
+    "image": "DSC08892.avif"
+  },
+  {
+    "id": 5,
+    "name": "Elegant Pure Silk Saree",
+    "code": "TTDS933",
+    "price": "16400",
+    "image": "DSC08894_611d2b9e-3b18-44af-8504-a2ba79b54889.avif"
+  },
+  {
+    "id": 6,
+    "name": "Elegant Pure Silk Saree",
+    "code": "TTDS933",
+    "price": "9680",
+    "image": "DSC08882_97b3921b-294c-4175-9a57-210ca9c0639c.avif"
+  },
+  {
+    "id": 7,
+    "name": "Elegant Pure Silk Saree",
+    "code": "TTDS933",
+    "price": "16400",
+    "image": "DSC08885_380421c4-3b67-4caf-81b4-03bcddd23dac.avif"
+  }
+]

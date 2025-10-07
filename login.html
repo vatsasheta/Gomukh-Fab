@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<head>
+  <title>Login | Gomukh Fab</title>
+  <link rel="stylesheet" href="Register.css"> 
+  <style>
+    .register-cont { margin-top: 150px; } 
+    .register-button { background-color: #28a745; }
+    .register-button:hover { background-color: #1e7e34; }
+  </style>
+</head>
+<body class="login-register">
+  <div class="register-cont">
+    <h1>Login</h1>
+    <form action="login.php" method="post">
+      <label for="username">User Name or Email:</label>
+      <input type="text" id="login_id" name="login_id" placeholder="Enter user name or email" required>
+      <label for="password">Password:</label>
+      <input type="password" id="password" name="password" placeholder="Enter your Password" required>
+      <button type="submit" class="register-button">Login</button>
+    </form>
+    <div class="login-prompt">
+      <a href="Register.html">Don't Have an Account? Register now</a>
+    </div>
+  </div>
+  <footer>
+    <div class="footer-cont">
+      <p>&copy; 2025 Gomukh Fab. All rights reserved.</p>
+    </div>
+  </footer>
+  <script>
+    function toggleTheme() {
+      const currentTheme = document.documentElement.getAttribute('data-theme');
+      const newTheme = currentTheme === 'dark' ? 'light' : 'dark';
+      
+      document.documentElement.setAttribute('data-theme', newTheme);
+      localStorage.setItem('theme', newTheme);
+    }
+
+    document.addEventListener('DOMContentLoaded', function() {
+      const savedTheme = localStorage.getItem('theme') || 'light';
+      document.documentElement.setAttribute('data-theme', savedTheme);
+    });
+  </script>
+</body>
+</html>

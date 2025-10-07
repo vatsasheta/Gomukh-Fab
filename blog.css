@@ -1,0 +1,58 @@
+.Blog {
+ 
+  background-color: white;
+  margin: 0;
+  padding: 0;
+}
+
+
+main {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  max-width: 1000px;
+  margin: 60px auto;
+  padding: 20px;
+}
+
+
+main  h2 {
+  text-align: center;
+  font-size: 32px;
+  color: black;
+  margin-bottom: 40px;
+}
+
+
+.blogs {
+  background-color: whitesmoke;
+  border-left: 6px solid darkgreen;
+  padding: 20px 24px;
+  margin-bottom: 25px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.05);
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.blogs:hover {
+  box-shadow: 0 6px 14px rgba(0,0,0,0.1);
+}
+
+
+.blogs h3 {
+  margin-top: 0;
+  color: black;
+  font-size: 20px;
+}
+
+
+.blogs .date {
+  color: #888;
+  font-size: 14px;
+  margin-bottom: 12px;
+  font-style: italic;
+}
+
+
+.blogs p {
+  color: #333;
+  line-height: 1.6;
+  font-size: 16px;
+}

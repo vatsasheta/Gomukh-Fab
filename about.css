@@ -1,0 +1,38 @@
+.about {
+  margin: 0;
+  padding: 0;
+  background-color: #f9f9f9;
+  color: #333;
+}
+
+.about-container {
+  font-family: 'Georgia', serif;
+  max-width: 900px;
+  margin: 60px auto;
+  padding: 0 20px;
+}
+
+.about-section {
+  margin-bottom: 50px;
+  padding: 20px;
+  background-color: #ffffff;
+  border-left: 6px solid #8B4513;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+  border-radius: 8px;
+}
+
+.about-section h2,
+.about-section h3 {
+  color: #5A3921;
+  margin-bottom: 15px;
+}
+
+.about-section ul {
+  padding-left: 20px;
+}
+
+.about-section li {
+  margin-bottom: 8px;
+}
+
+

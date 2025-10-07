@@ -1,0 +1,53 @@
+.fabt{
+  margin: 0;
+  padding: 0;
+  background-image:image-set("saree4.jpg") ;
+  background-size: cover; 
+}
+#fabtype1 {
+  background-color: white;
+  display: flex;
+  align-content: center;
+  justify-content: space-between;
+  align-items: center;
+  margin: 200px 100px 50px 100px;
+  padding: 50px 40px 50px 40px;
+  border-radius: 0.5%;
+}
+#fabtype11 {
+  width: 50%;
+}
+#fabtype12 {
+  width: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: left;
+
+  font-size: 26px;
+  font-family: fantasy;
+  font-weight: 500;
+}
+
+#fabtype2 {
+  background-color: white;
+  display: flex;
+  align-content: center;
+  justify-content: space-between;
+  align-items: center;
+  margin: 200px 100px 50px 100px;
+  padding: 50px 40px 50px 40px;
+  border-radius: 0.5%;
+}
+#fabtype21 {
+  width: 50%;
+}
+#fabtype22 {
+  width: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: left;
+
+  font-size: 26px;
+  font-family: fantasy;
+  font-weight: 500;
+}

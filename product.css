@@ -1,0 +1,11 @@
+.items {
+  margin: 0;
+  padding: 0;
+  background-color: whitesmoke;
+  background-size: cover;
+}
+.product1 {
+  padding: 30px;
+  background-color: white;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}

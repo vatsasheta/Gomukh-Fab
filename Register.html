@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<head>
+  <title>Register | Gomukh Fab</title>
+  <link rel="stylesheet" href="Register.css">
+</head>
+<body class="login-register">
+  <div class="register-cont">
+    <h1>Register</h1>
+    <form action="Register.php" method="post">
+      <label for="username">User Name:</label>
+      <input type="text" id="username" name="username" placeholder="Enter user name" required>
+      <label for="email">Email:</label>
+      <input type="email" id="email" name="email" placeholder="Enter your Email" required>
+      <label for="password">Password:</label>
+      <input type="password" id="password" name="password" placeholder="Enter your Password" required>
+      <label for="rpassword">Re-enter Password:</label>
+      <input type="password" id="rpassword" name="rpassword" placeholder="Re-enter your Password" required>
+      <button type="submit" class="register-button">Create Account</button>
+    </form>
+    <div class="login-prompt">
+      <a href="login.html">Already Have an Account? Login now</a>
+    </div>
+  </div>
+  <footer>
+    <div class="footer-cont">
+      <p>&copy; 2025 Gomukh Fab. All rights reserved.</p>
+    </div>
+  </footer>
+  <script>
+    document.querySelector("form").addEventListener("submit", function (e) {
+      const password = document.getElementById("password").value;
+      const rpassword = document.getElementById("rpassword").value;
+      const errorMsg = [];
+      if (password.length < 8) errorMsg.push("At least 8 characters.");
+      if (!/[A-Z]/.test(password)) errorMsg.push("One uppercase letter.");
+      if (!/[a-z]/.test(password)) errorMsg.push("One lowercase letter.");
+      if (!/[0-9]/.test(password)) errorMsg.push("One number.");
+      if (!/[!@#$%^&*]/.test(password)) errorMsg.push("One special character (!@#$%^&*).");
+      if (password !== rpassword) {
+        errorMsg.push("Passwords do not match.");
+      }
+      if (errorMsg.length > 0) {
+        e.preventDefault();
+        alert("Password Error:\n" + errorMsg.join("\n"));
+      }
+    });
+
+    // Theme Toggle implementation
+    function toggleTheme() {
+      const currentTheme = document.documentElement.getAttribute('data-theme');
+      const newTheme = currentTheme === 'dark' ? 'light' : 'dark';
+      
+      document.documentElement.setAttribute('data-theme', newTheme);
+      localStorage.setItem('theme', newTheme);
+    }
+
+    // Load saved theme
+    document.addEventListener('DOMContentLoaded', function() {
+      const savedTheme = localStorage.getItem('theme') || 'light';
+      document.documentElement.setAttribute('data-theme', savedTheme);
+    });
+  </script>
+</body>
+</html>
